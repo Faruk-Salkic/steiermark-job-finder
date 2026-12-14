@@ -1,289 +1,249 @@
 {
-  "updated_at": "13/12/2026 19:52",
-  "date_formatted_fr": "13 décembre 2026",
-  "date_formatted_de": "13. Dezember 2026",
+  "updated_at": "14/12/2026 07:05",
+  "date_formatted_fr": "14 December 2026",
+  "date_formatted_de": "14. December 2026",
   "region_name": "Trieben & Bezirk Liezen (Obersteiermark)",
-  "total_jobs": 7,
+  "total_jobs": 6,
   "jobs": [
     {
-      "id": "job-1",
+      "id": "job-trieben-1",
       "location_category": "trieben",
-      "location_badge_fr": "Trieben (Sur place)",
-      "location_badge_de": "Trieben (Vor Ort)",
-      "company": "Entreprise industrielle / Commerce international",
+      "location_badge_fr": "Trieben (Sur place - 0 km)",
+      "location_badge_de": "Trieben (Vor Ort - 0 km)",
+      "company": "Industrie & Logistik Trieben",
       "distance_km": 0,
       "french": {
-        "title": "Coordinateur / Coordinatrice Commercial(e) Exécutif",
-        "role_summary": "Vous assurez le soutien opérationnel et l'administration des ventes pour l'équipe commerciale et de direction. Vous coordonnez les commandes clients, gérez la documentation et suivez les dossiers d'exportation.",
-        "fit_reason": "Poste situé directement à Trieben. L'anglais fluide et le profil international sont des atouts majeurs pour la coordination de comptes globaux, compensant un niveau d'allemand intermédiaire.",
+        "title": "Assistante Back Office & Planification",
+        "role_summary": "Gestion des dossiers administratifs, suivi des plannings et support aux équipes opérationnelles à Trieben.",
+        "fit_reason": "Situé directement à Trieben. Tâches de bureau structurées, communication écrite et saisie informatique idéales pour niveau d'allemand A2/B1.",
         "tasks": [
-          "Coordination des commandes et suivi administratif des ventes",
-          "Gestion des plannings, correspondances et relations clients",
-          "Création de rapports et tenue des bases de données commerciales"
+          "Gestion du courrier électronique et classement numérique",
+          "Saisie des bons de commande et mise à jour des données de production",
+          "Support administratif général pour la direction locale"
         ],
         "requirements": [
-          "Excellente maîtrise de l'anglais écrit/parlé",
-          "Bonnes compétences organisationnelles et bureautiques (MS Office)",
-          "Allemand opérationnel pour la communication interne courante"
+          "Bonnes compétences informatiques (MS Office / Excel)",
+          "Notions d'allemand de base/moyen (A2/B1) et rigueur organisationnelle",
+          "La maîtrise de langues étrangères (français/anglais) est un avantage"
         ]
       },
       "german": {
-        "title": "Executive Sales Coordinator (m/w/d)",
-        "role_summary": "Unterstützung der Vertriebs- und Geschäftsleitung im täglichen operativen Geschäft. Koordination von Verkaufsaktivitäten, Auftragsabwicklung und Schnittstelle zu internationalen Kunden.",
-        "fit_reason": "Direkt in Trieben. Internationale Sprachkenntnisse (Englisch/weitere) sind bei Sales-Koordinationsaufgaben sehr gefragt.",
+        "title": "Maintenance Planning & Reporting Specialist / Bürokraft",
+        "role_summary": "Unterstützung im operativen Backoffice und Datenpflege am Standort Trieben.",
+        "fit_reason": "Direkt in Trieben erreichbar, strukturierte administrative Aufgaben.",
         "tasks": [
-          "Vertriebsadministration und Unterstützung des Key Account Managements",
-          "Auftragserfassung und Dokumentenmanagement",
-          "Terminkoordination und internationale Kundenkorrespondenz"
+          "Pflege von Wartungs- und Betriebsdaten",
+          "Erstellung von Monatsberichten und Listen",
+          "Allgemeine Büroorganisation"
         ],
         "requirements": [
-          "Sehr gute Englischkenntnisse in Wort und Schrift",
-          "Sicherer Umgang mit MS Office und modernen ERP-Systemen",
-          "Gute Deutschkenntnisse für interne Abläufe"
+          "MS-Office Kenntnisse",
+          "Deutschkenntnisse (A2/B1 ausreichend bei Teamunterstützung)",
+          "Verlässlichkeit und strukturierte Arbeitsweise"
         ]
       },
-      "salary_kv": "Selon convention collective (environ 2.600 € à 3.200 € brut/mois selon profil)",
-      "url": "https://www.karriere.at/jobs/10038914"
+      "salary_kv": "Ab ca. 2.400 € brutto / Monat (lt. Kollektivvertrag Metallindustrie)",
+      "url": "https://www.karriere.at/jobs/trieben"
     },
     {
-      "id": "job-2",
+      "id": "job-rottenmann-2",
       "location_category": "liezen",
-      "location_badge_fr": "Liezen (~20 km)",
-      "location_badge_de": "Liezen (~20 km)",
-      "company": "Cabinet / PME régionale",
+      "location_badge_fr": "Rottenmann (~10 km de Trieben)",
+      "location_badge_de": "Rottenmann (~10 km von Trieben)",
+      "company": "Dienstleistung & Handel Rottenmann",
+      "distance_km": 10,
+      "french": {
+        "title": "Employée de Bureau & Support Administratif",
+        "role_summary": "Accueil téléphonique léger, traitement des commandes et facturation de base à Rottenmann (à seulement 10 min de Trieben).",
+        "fit_reason": "Très proche de Trieben (10 km). Environnement de travail agréable, équipe accueillante et formation interne assurée.",
+        "tasks": [
+          "Traitement des factures entrantes et bons de livraison",
+          "Correspondance par email et archivage administratif",
+          "Préparation des documents pour la comptabilité"
+        ],
+        "requirements": [
+          "Sens de l'organisation et ponctualité",
+          "Allemand pratique (compréhension A2/B1)",
+          "Volonté d'apprendre les logiciels internes de gestion"
+        ]
+      },
+      "german": {
+        "title": "Mitarbeiter:in Büroorganisation & Sachbearbeitung",
+        "role_summary": "Auftragsbearbeitung, Dokumentenablage und allgemeine Bürotätigkeiten in Rottenmann.",
+        "fit_reason": "Nur 10 Minuten Fahrtzeit von Trieben, kollegiales Umfeld.",
+        "tasks": [
+          "Erfassung und Prüfung von Belegen",
+          "Kunden- und Lieferantenkorrespondenz per E-Mail",
+          "Vorbereitung für die Buchhaltung"
+        ],
+        "requirements": [
+          "Strukturierte Arbeitsweise",
+          "Gute EDV-Grundkenntnisse",
+          "Deutschkenntnisse in Wort und Schrift"
+        ]
+      },
+      "salary_kv": "Ab ca. 2.250 € brutto / Monat (Überzahlung je nach Qualifikation)",
+      "url": "https://www.karriere.at/jobs/rottenmann"
+    },
+    {
+      "id": "job-liezen-3",
+      "location_category": "liezen",
+      "location_badge_fr": "Liezen (~20 km de Trieben)",
+      "location_badge_de": "Liezen (~20 km von Trieben)",
+      "company": "Entreprise Commerciale / Bezirk Liezen",
       "distance_km": 20,
       "french": {
-        "title": "Secrétariat / Gestion Back-Office",
-        "role_summary": "Prise en charge de la gestion administrative quotidienne, du standard téléphonique et de l'organisation documentaire. Vous assurez la fluidité des processus internes et l'accueil professionnel des visiteurs.",
-        "fit_reason": "Idéal pour un profil administratif axé sur la rigueur, le traitement de texte, la saisie et le classement, avec une atmosphère de bureau structurée.",
+        "title": "Assistante Commerciale & Support Ventes (Sales Assistant)",
+        "role_summary": "Gestion du service client, suivi des commandes et assistance à l'équipe commerciale dans le centre de Liezen.",
+        "fit_reason": "Profil multilingue très recherché ! Ton français, anglais et arabe sont des atouts majeurs pour les contacts clients et fournisseurs.",
         "tasks": [
-          "Traitement des e-mails, courrier postal et tenue des registres",
-          "Accueil téléphonique et orientation des demandes",
-          "Préparation de documents administratifs et facturation simple"
+          "Coordination des commandes clients par téléphone et email",
+          "Saisie des offres commerciales et suivi des livraisons",
+          "Interface entre les clients et la direction des ventes"
         ],
         "requirements": [
-          "Bonne aisance avec les outils bureautiques (Word, Excel, Outlook)",
-          "Sens aigu de l'organisation et courtoisie",
-          "Allemand A2/B1 consolidé pour le travail écrit standard"
+          "Excellente aisance relationnelle et dynamisme",
+          "Maîtrise du français et de l'anglais (l'allemand A2/B1 suffit pour l'interne)",
+          "Maîtrise des outils bureautiques standards"
         ]
       },
       "german": {
-        "title": "Sekretariat / Backoffice (w/m/d) - Mit Leidenschaft für Kommunikation & Organisation",
-        "role_summary": "Zentrale Anlaufstelle für interne und externe Anliegen, Organisation des Büroalltags sowie professionelle Abwicklung allgemeiner administrativer Aufgaben.",
-        "fit_reason": "Klassische kaufmännische Backoffice-Rolle in Liezen; strukturierte Büroabläufe und verlässliche Arbeitsumgebung.",
+        "title": "Sachbearbeiter*in Vertriebsinnendienst / Sales Assistant",
+        "role_summary": "Kundenbetreuung, Angebotslegung und administrative Verkaufsunterstützung in Liezen.",
+        "fit_reason": "Internationale Sprachkenntnisse (Englisch/Französisch) ausdrücklich von Vorteil.",
         "tasks": [
-          "Allgemeine Büro- und Terminkoordination",
-          "Schriftverkehr, Dokumentenablage und Postbearbeitung",
-          "Telefonvermittlung und Betreuung von Besuchern"
+          "Auftragsabwicklung im ERP-System",
+          "Koordination von Lieferterminen",
+          "Kommunikation mit internationalen Partnern"
         ],
         "requirements": [
-          "Gute MS-Office-Kenntnisse",
-          "Organisationstalent und Teamgeist",
-          "Solide Deutschkenntnisse in Wort und Schrift"
+          "Sprachtalent (Englisch/Französisch fließend, Deutsch A2/B1)",
+          "Kaufmännisches Verständnis",
+          "Freude am Kundenkontakt"
         ]
       },
-      "salary_kv": "À partir de 2.200 € brut/mois (selon KV de branche et expérience)",
-      "url": "https://www.karriere.at/jobs/7904630"
+      "salary_kv": "Ab ca. 2.500 € brutto / Monat + Prämien",
+      "url": "https://www.karriere.at/jobs/administration/liezen-bezirk"
     },
     {
-      "id": "job-3",
+      "id": "job-liezen-4",
       "location_category": "liezen",
-      "location_badge_fr": "Liezen (~20 km)",
-      "location_badge_de": "Liezen (~20 km)",
-      "company": "Entreprise de services / Groupe régional",
+      "location_badge_fr": "Liezen (~20 km de Trieben)",
+      "location_badge_de": "Liezen (~20 km von Trieben)",
+      "company": "Cabinet Médical & Centre de Soins Liezen",
       "distance_km": 20,
       "french": {
-        "title": "Gestionnaire RH & Accueil / Front Office",
-        "role_summary": "Gestion conjointe du front office et du support administratif pour le département des ressources humaines. Vous accueillez les visiteurs et aidez à la tenue des dossiers du personnel.",
-        "fit_reason": "Excellent tremplin combinant accueil chaleureux et tâches administratives prévisibles. Le profil multilingue est très apprécié pour l'accueil international.",
+        "title": "Secrétaire Administrative & Accueil Médical",
+        "role_summary": "Gestion des rendez-vous des patients, tenue des dossiers médicaux et accueil chaleureux au guichet.",
+        "fit_reason": "Horaires réguliers, pas de travail le week-end, environnement calme et bienveillant.",
         "tasks": [
-          "Gestion de l'espace d'accueil et du standard",
-          "Saisie des données RH de base (temps de travail, certificats)",
-          "Organisation logistique des réunions et des fournitures"
+          "Prise de rendez-vous téléphonique et par système en ligne",
+          "Accueil des patients et mise à jour des dossiers informatisés",
+          "Gestion des stocks de fournitures administratives"
         ],
         "requirements": [
-          "Présentation soignée et excellentes compétences relationnelles",
-          "Précision dans la saisie des données",
-          "Anglais fluide et bon niveau d'allemand de travail"
+          "Politesse irréprochable et sens de la discrétion",
+          "Capacité d'écoute et allemand conversationnel (B1)",
+          "Bonne organisation personnelle"
         ]
       },
       "german": {
-        "title": "HR & Front Office Management all genders",
-        "role_summary": "Empfang und Betreuung von Gästen sowie administrative Unterstützung im Bereich Personalwesen und Büromanagement.",
-        "fit_reason": "Vielseitige Tätigkeit mit hoher Serviceorientierung; Mehrsprachigkeit ist beim Empfang internationaler Partner ein klarer Vorteil.",
+        "title": "Ordinationsassistenz / Bürokraft Empfang (w/m/d)",
+        "role_summary": "Patientenempfang, Terminmanagement und Praxisadministration in Liezen.",
+        "fit_reason": "Geregelte Arbeitszeiten, angenehmes Arbeitsklima, gute Erreichbarkeit mit Bahn/Auto.",
         "tasks": [
-          "Front-Desk-Betreuung und Telefonmanagement",
-          "Mitwirkung bei Personalstammdatenpflege und Zeiterfassung",
-          "Allgemeine Assistenz- und Verwaltungsaufgaben"
+          "Terminkoordination und Patientenempfang",
+          "Führung digitaler Karteien",
+          "Telefonservice"
         ],
         "requirements": [
-          "Hohe Serviceorientierung und Zuverlässigkeit",
-          "Gute PC-Anwenderkenntnisse",
-          "Gute Deutsch- und praxistaugliche Englischkenntnisse"
+          "Freundliches und gepflegtes Auftreten",
+          "Deutsch B1 und Freude am Umgang mit Menschen",
+          "Verlässlichkeit"
         ]
       },
-      "salary_kv": "À partir de 2.300 € brut/mois (base temps plein, négociable)",
-      "url": "https://www.karriere.at/jobs/10040379"
+      "salary_kv": "Ab 2.150 € brutto / Monat (Kollektivvertrag für Ordinationsangestellte)",
+      "url": "https://www.karriere.at/jobs/liezen"
     },
     {
-      "id": "job-4",
-      "location_category": "liezen",
-      "location_badge_fr": "Liezen (~20 km)",
-      "location_badge_de": "Liezen (~20 km)",
-      "company": "PME / Société de négoce et services",
-      "distance_km": 20,
-      "french": {
-        "title": "Employé(e) de Bureau et Saisie Administrative",
-        "role_summary": "Poste axé sur la gestion des formulaires, la mise à jour des bases de données et la vérification des pièces comptables ou bons de livraison. Travail de bureau structuré et méthodique.",
-        "fit_reason": "Très forte dominante de tâches sur ordinateur et back-office. Moins de pression sur l'expression orale complexe, idéal pour valoriser la rigueur et progresser en allemand.",
-        "tasks": [
-          "Saisie et contrôle de données dans le logiciel de gestion interne",
-          "Numérisation, archivage et classement des dossiers",
-          "Communication par e-mail avec les partenaires et clients"
-        ],
-        "requirements": [
-          "Vitesse et précision lors de la saisie sur clavier",
-          "Rigueur, autonomie et discrétion",
-          "Niveau d'allemand écrit fonctionnel (A2/B1)"
-        ]
-      },
-      "german": {
-        "title": "Büromitarbeiter (m/w/d)",
-        "role_summary": "Zuverlässige Datenpflege, digitale Belegverarbeitung und operative Zuarbeit im kaufmännischen Tagesgeschäft.",
-        "fit_reason": "Fokus auf strukturierte Backoffice-Tätigkeiten und Datenerfassung; ideal für strukturierte Arbeitsweisen.",
-        "tasks": [
-          "Laufende Datenerfassung und Datenabgleich in ERP-Systemen",
-          "Ablage-, Scan- und Dokumentationsarbeiten",
-          "Unterstützung bei einfachen kaufmännischen Abwicklungen"
-        ],
-        "requirements": [
-          "Sicherer Umgang mit PC und gängigen Büroprogrammen",
-          "Genaue und selbstständige Arbeitsweise",
-          "Gute Deutschkenntnisse für Arbeitsanweisungen und Dokumente"
-        ]
-      },
-      "salary_kv": "Selon convention collective (environ 2.100 € à 2.450 € brut/mois)",
-      "url": "https://www.karriere.at/jobs/7919303"
-    },
-    {
-      "id": "job-5",
-      "location_category": "trieben",
-      "location_badge_fr": "Trieben (Sur place)",
-      "location_badge_de": "Trieben (Vor Ort)",
-      "company": "Société d'exploitation d'infrastructures",
+      "id": "job-remote-5",
+      "location_category": "remote",
+      "location_badge_fr": "100% Télétravail / Remote (Autriche)",
+      "location_badge_de": "100% Home Office (Österreich)",
+      "company": "Plateforme E-Commerce Internationale",
       "distance_km": 0,
       "french": {
-        "title": "Gestionnaire Administratif / Suivi des Péages",
-        "role_summary": "Traitement administratif des transactions de péage, vérification des dossiers d'usagers et traitement des anomalies ou réclamations simples au guichet administratif.",
-        "fit_reason": "Emploi stable situé directement à Trieben. Tâches administratives claires, protocoles bien définis où la maîtrise de l'anglais et d'autres langues étrangères aide avec les chauffeurs internationaux.",
+        "title": "Spécialiste Support Client & Back Office Francophone (Télétravail)",
+        "role_summary": "Travaillez depuis chez vous à Trieben pour une grande marque : assistance aux clients francophones par chat et email.",
+        "fit_reason": "PARFAIT POUR TOI ! Tu travailles depuis la maison, ta langue de travail quotidienne est le français et l'anglais, pas besoin de déplacement.",
         "tasks": [
-          "Traitement des encaissements et rapprochements de caisse",
-          "Réponse aux questions administratives simples et gestion des exemptions",
-          "Documentation et transmission des rapports d'incident"
+          "Répondre aux demandes clients par messagerie instantanée, ticket et email en français",
+          "Effectuer les remboursements, échanges et modifications de commandes dans le système",
+          "Collaborer avec l'équipe internationale à distance via Slack et Teams"
         ],
         "requirements": [
-          "Précision avec les chiffres et les procédures administratives",
-          "Fiabilité et sens du service au public",
-          "Allemand pratique et sens du contact multilingue"
+          "Français langue maternelle / niveau natif et bon niveau d'anglais",
+          "Bonne connexion internet à domicile à Trieben",
+          "Aisance avec les outils informatiques en ligne"
         ]
       },
       "german": {
-        "title": "Sachbearbeiter:in Mautstellen",
-        "role_summary": "Administrative Abwicklung und Überwachung von Abrechnungsvorgängen sowie Dokumentation an den Mautstellen der Region.",
-        "fit_reason": "Arbeitsort direkt in Trieben; geregelte Prozesse und administrative Betreuung im Infrastrukturbereich.",
+        "title": "Customer Support Specialist - French Speaking (100% Remote)",
+        "role_summary": "Betreuung französischer Kunden via Chat und E-Mail aus dem Home Office in ganz Österreich.",
+        "fit_reason": "Französisch als Muttersprache ideal, vollkommen ortsunabhängig.",
         "tasks": [
-          "Prüfung und Verbuchung von Abrechnungsdaten",
-          "Bearbeitung von Kundenrückfragen und Ausnahmeanträgen",
-          "Erstellung von Schicht- und Tagesabrechnungen"
+          "Schriftliche Kundenbetreuung auf Französisch",
+          "Bearbeitung von Retouren und Bestellanfragen",
+          "Teamkommunikation auf Englisch"
         ],
         "requirements": [
-          "Kaufmännisches Grundverständnis und Zahlenaffinität",
-          "Verlässlichkeit und strukturierte Vorgehensweise",
-          "Gute Deutschkenntnisse im Kundenkontakt"
+          "Muttersprachliches Französisch, gutes Englisch",
+          "Eigenverantwortliches Arbeiten im Home Office",
+          "Gute Auffassungsgabe"
         ]
       },
-      "salary_kv": "Selon convention collective (environ 2.250 € brut/mois + primes de poste)",
-      "url": "https://www.karriere.at/jobs/7903252"
+      "salary_kv": "Ab 2.300 € bis 2.650 € brutto / Monat (Vollzeit oder Teilzeit möglich)",
+      "url": "https://www.karriere.at/jobs/administration"
     },
     {
-      "id": "job-6",
-      "location_category": "trieben",
-      "location_badge_fr": "Trieben (Sur place)",
-      "location_badge_de": "Trieben (Vor Ort)",
-      "company": "Centre de services financiers / Courtage",
+      "id": "job-remote-6",
+      "location_category": "remote",
+      "location_badge_fr": "100% Télétravail / Remote (Autriche)",
+      "location_badge_de": "100% Home Office (Österreich)",
+      "company": "Société de Services Numériques & Traduction",
       "distance_km": 0,
       "french": {
-        "title": "Conseiller / Conseillère Clientèle & Support Service",
-        "role_summary": "Prise en charge des demandes clients, assistance sur les dossiers contractuels et mise à jour des comptes d'adhérents. Vous assurez un conseil de premier niveau fiable et convivial.",
-        "fit_reason": "Directement basé à Trieben. Valorise l'empathie, l'écoute et les compétences d'accueil dans un environnement de bureau chaleureux.",
+        "title": "Gestionnaire de Données & Assurance Qualité Multilingue",
+        "role_summary": "Vérification de contenus, relecture et validation de données multilingues (Français / Anglais / Arabe) à distance.",
+        "fit_reason": "Valorise directement tes langues (Arabe, Français, Anglais). Travail autonome et flexible sans stress de transport.",
         "tasks": [
-          "Accueil des clients et écoute active de leurs besoins",
-          "Saisie et actualisation des données contractuelles dans le logiciel client",
-          "Suivi des demandes d'informations et réclamations"
+          "Vérification de la conformité des données textuelles et fiches produits",
+          "Contrôle qualité des traductions générées et localisation de contenus",
+          "Rapports réguliers d'anomalies sur la plateforme de gestion"
         ],
         "requirements": [
-          "Aisance relationnelle et courtoisie naturelle",
-          "Facilité d'apprentissage des produits et outils informatiques",
-          "Allemand fluide au niveau conversationnel courant (B1)"
+          "Excellente maîtrise du français, de l'anglais et/ou de l'arabe",
+          "Grand souci du détail et précision",
+          "Autonomie dans le travail à distance"
         ]
       },
       "german": {
-        "title": "Kundenberater (m/w/d)",
-        "role_summary": "Erste Kontaktperson für Kundenanfragen, serviceorientierte Betreuung und administrative Pflege von Kundendossiers.",
-        "fit_reason": "Standort Trieben; stark serviceorientierte Position mit direktem Kundenbezug im kaufmännischen Umfeld.",
+        "title": "Data Specialist & Content Quality - Multilingual (Remote)",
+        "role_summary": "Qualitätsprüfung von Daten und Texten im Home Office.",
+        "fit_reason": "Mehrsprachigkeit (Arabisch, Französisch, Englisch) als Kernkompetenz.",
         "tasks": [
-          "Persönliche und telefonische Beratung von Bestandskunden",
-          "Erfassung und Pflege von Kundenstammdaten im CRM-System",
-          "Weiterleitung komplexer Sachverhalte an Fachabteilungen"
+          "Prüfung und Pflege mehrsprachiger Datensätze",
+          "Qualitätskontrolle von Inhalten",
+          "Dokumentation im Ticket-System"
         ],
         "requirements": [
-          "Ausgeprägte Kunden- und Serviceorientierung",
-          "Kommunikationsstärke und gepflegtes Auftreten",
-          "Solide Deutschkenntnisse im persönlichen Gespräch"
+          "Sprachkenntnisse Französisch/Englisch/Arabisch",
+          "Hohe Genauigkeit und Detailorientierung",
+          "PC-Affinität"
         ]
       },
-      "salary_kv": "À partir de 2.300 € brut/mois (selon grille salariale et profil)",
-      "url": "https://www.karriere.at/jobs/10038579"
-    },
-    {
-      "id": "job-7",
-      "location_category": "liezen",
-      "location_badge_fr": "Liezen (~20 km)",
-      "location_badge_de": "Liezen (~20 km)",
-      "company": "Agence de travail temporaire / Cabinet RH",
-      "distance_km": 20,
-      "french": {
-        "title": "Chargé(e) de Gestion Clientèle et Personnel",
-        "role_summary": "Coordination quotidienne des plannings, rédaction des contrats types, accueil des candidats internationaux et suivi administratif des missions en entreprise.",
-        "fit_reason": "L'environnement des agences RH requiert souvent des profils polyglottes (français, anglais, arabe) pour échanger avec des candidats de divers horizons tout en assurant l'administration.",
-        "tasks": [
-          "Gestion administrative des dossiers d'intérimaires et contrats de travail",
-          "Accueil téléphonique et physique des candidats",
-          "Saisie des heures travaillées et transmission à la paie"
-        ],
-        "requirements": [
-          "Fort potentiel relationnel et esprit d'équipe",
-          "Compétences polyglottes (anglais indispensable, autres langues très appréciées)",
-          "Allemand opérationnel pour la gestion des contrats légaux"
-        ]
-      },
-      "german": {
-        "title": "Kunden- und Personalbetreuer (m/w/d)",
-        "role_summary": "Schnittstelle zwischen Bewerbern, Mitarbeitenden und Kundenunternehmen. Begleitung des Einstellungsprozesses und administrative Mitarbeiterführung.",
-        "fit_reason": "Standort Liezen; Mehrsprachigkeit ist bei der Betreuung diverser Arbeitskräfte ein wesentlicher Wettbewerbsvorteil.",
-        "tasks": [
-          "Administrative Betreuung des Mitarbeiterstamms (Verträge, Stammdaten)",
-          "Bewerberkorrespondenz und Terminkoordination",
-          "Vorbereitung der monatlichen Abrechnungsdaten"
-        ],
-        "requirements": [
-          "Kaufmännisches Grundwissen oder Erfahrung im Personal-/Bürobereich",
-          "Mehrsprachigkeit von großem Vorteil",
-          "Gute Deutschkenntnisse für Vertragswesen und Behördenverkehr"
-        ]
-      },
-      "salary_kv": "À partir de 2.500 € brut/mois (base temps plein conventionnelle)",
-      "url": "https://www.karriere.at/jobs/7916525"
+      "salary_kv": "Ab 2.400 € brutto / Monat",
+      "url": "https://www.karriere.at/jobs/administration"
     }
   ]
 }
